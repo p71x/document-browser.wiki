@@ -1,6 +1,6 @@
 # Welcome to the document-browser
 
-Project name is temporary – no idea for better name for now. Project is in very early stages of development. For now it aims for simple and ergonomic file browser and viewer. Who nows in what direction it will go...
+Project name is temporary – no idea for better name for now. It is in very early stages of development. For now it aims for simple and ergonomic file browser and viewer. Who knows in what direction it will go...
 
 ## What is now:
 - simple GUI app, driven by keyboard shortcuts and mouse
