@@ -4,18 +4,19 @@ Project is in very early stages of development. For now it aims for simple and e
 
 ## What is now:
 - simple GUI app, driven by keyboard shortcuts and mouse
-- view PDF and EPUB files in single window
-- go between pages, zoom page
-- remember and open last viewed file
+- view one PDF, EPUB or some other format file in single window
+- go between pages, zoom page, choose grayscale or RGB view
+- remember document, page and zoom at exit and open last viewed file at start
+- lot of bugs :)
 
 ## To be done:
-- browse and manipulate history of viewed files
+- scrollbars in main view
 - open files from history
-- scrolled view
+- browse and manipulate history of viewed files
 - multiple views (of single file and many different files)
-- file browser panel
-- file comments / notes (stored externally to file)
-- file metadata (stored externally to file)
+- file browser panel (view collections of documents)
+- file comments / notes (stored externally to document file)
+- file metadata (stored externally to document file)
 - user definable key shortcuts
 - view collections of files as document (for example folder of photos as single sequence) – easily swith between documents
 
