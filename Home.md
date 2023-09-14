@@ -10,6 +10,7 @@ Project name is temporary – no idea for better name for now. It is in very ear
 - lot of bugs :)
 
 ## To be done:
+- help view for key shortcuts
 - scrollbars in main view
 - open files from history
 - browse and manipulate history of viewed files
