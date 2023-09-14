@@ -1,4 +1,4 @@
-# Welcome to the document-browser wiki!
+# Welcome to the document-browser
 
 Project is in very early stages of development. For now it aims for simple and ergonomic file browser and viewer.
 
