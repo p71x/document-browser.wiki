@@ -9,7 +9,7 @@ Project name is temporary – no idea for better name for now. It is in very ear
 - remember document, page and zoom at exit and open last viewed file at start
 - lot of bugs :)
 
-## To be done:
+## To do:
 - file check before opening; don't close when file is corrupted or in improper format
 - help view for key shortcuts
 - scrollbars in main view
