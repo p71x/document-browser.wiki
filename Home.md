@@ -22,5 +22,9 @@ Project name is temporary – no idea for better name for now. It is in very ear
 - user definable key shortcuts
 - view collections of files as document (for example folder of photos as single sequence) – easily swith between documents
 
+## History
 
+Project starting point was one of the examples from PyMuPDF – https://github.com/pymupdf/PyMuPDF-Utilities/blob/master/examples/browse-document/browse.py. 
+
+Now it evolved and almost all code is written from scrath.
 
