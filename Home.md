@@ -2,7 +2,7 @@
 
 Project name is temporary – no idea for better name for now. It is in very early stages of development. For now it aims for simple and ergonomic file browser and viewer. Who knows in what direction it will go...
 
-## What is now:
+## What is done:
 - simple GUI app, driven by keyboard shortcuts and mouse
 - view one PDF, EPUB or some other format file in single window
 - go between pages, zoom page, choose grayscale or RGB view
@@ -10,6 +10,7 @@ Project name is temporary – no idea for better name for now. It is in very ear
 - lot of bugs :)
 
 ## To be done:
+- file check before opening; don't close when file is corrupted or in improper format
 - help view for key shortcuts
 - scrollbars in main view
 - open files from history
