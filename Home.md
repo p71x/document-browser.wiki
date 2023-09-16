@@ -8,11 +8,11 @@ Project name is temporary – no idea for better name for now. It is in very ear
 - go between pages, zoom page, choose grayscale or RGB view
 - remember document, page and zoom at exit and open last viewed file at start
 - open file through selection from disk or from history of previously viewed files
+- help view for key shortcuts
 - lot of bugs :)
 
 ## To do list:
 - file check before opening; don't close when file is corrupted or in improper format
-- help view for key shortcuts
 - scrollbars in main view
 - browse and manipulate history of viewed files
 - multiple views (of single file and many different files)
