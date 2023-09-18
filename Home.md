@@ -21,7 +21,7 @@ Project name is temporary – no idea for better name for now. It is in very ear
 - file comments / notes (stored externally to document file)
 - file metadata (stored externally to document file)
 - user definable key shortcuts
-- view collections of files as document (for example folder of photos as single sequence) – easily swith between documents
+- view collections of files as document (for example folder of photos as sequence of images) – easily swith between documents
 
 ## History
 
