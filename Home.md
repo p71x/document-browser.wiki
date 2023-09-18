@@ -8,6 +8,7 @@ Project name is temporary – no idea for better name for now. It is in very ear
 - go between pages, zoom page, choose grayscale or RGB view
 - remember document, page and zoom at exit and open last viewed file at start
 - open file through selection from disk or from history of previously viewed files
+- multiple views (view many different files at once)
 - help view for key shortcuts
 - lot of bugs :)
 
@@ -15,7 +16,7 @@ Project name is temporary – no idea for better name for now. It is in very ear
 - file check before opening; don't close when file is corrupted or in improper format
 - scrollbars in main view
 - browse and manipulate history of viewed files
-- multiple views (of single file and many different files)
+- multiple views (of single file)
 - file browser panel (view collections of documents)
 - file comments / notes (stored externally to document file)
 - file metadata (stored externally to document file)
