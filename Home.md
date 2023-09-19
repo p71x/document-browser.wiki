@@ -3,18 +3,18 @@
 Project name is temporary – no idea for better name for now. It is in very early stages of development. For now it aims for simple and ergonomic file browser and viewer. Who knows in what direction it will go...
 
 ## What is done:
-- simple GUI app, driven by keyboard shortcuts and mouse
-- view one PDF, EPUB or some other format file in single window
+- simple, minimalistic GUI app, driven by keyboard shortcuts and mouse
+- view one or more PDF, EPUB or some other format files, each in single window
 - go between pages, zoom page, choose grayscale or RGB view
-- remember document, page and zoom at exit and open last viewed file at start
+- remember document or set of documents, their page and zoom at exit and open last viewed file(s) at start
 - open file through selection from disk or from history of previously viewed files
 - multiple views (view many different files at once)
 - help view for key shortcuts
 - lot of bugs :)
 
 ## To do list:
-- file check before opening; don't close when file is corrupted or in improper format
 - scrollbars in main view
+- file check before opening; don't close when file is corrupted or in improper format
 - browse and manipulate history of viewed files
 - multiple views (of single file)
 - file browser panel (view collections of documents)
